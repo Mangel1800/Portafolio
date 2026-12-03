@@ -1,0 +1,13 @@
+# sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editor
+.vscode/
+*.code-workspace
+
+# respaldos y temporales
+*.tmp
+*.bak
+~$*
