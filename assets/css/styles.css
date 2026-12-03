@@ -1,14 +1,4 @@
-/* ==========================================================
-   PORTAFOLIO - ANGEL NUNEZ ZAMUDIO
-   Un solo archivo de estilos, organizado por secciones.
-   Estilo inspirado en GTA VI (tipografia y colores):
-   noche morada, rosa neon, naranja de atardecer, turquesa
-   y titulos condensados en mayusculas.
-   Todos los colores viven en las variables del tema: para
-   cambiar la paleta solo se editan los dos bloques de abajo.
-   ========================================================== */
-
-
+/* Hoja de estilos*/
 /* ---------- tema oscuro (por defecto) ---------- */
 :root,
 :root[data-bs-theme="dark"] {
