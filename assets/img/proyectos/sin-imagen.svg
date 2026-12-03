@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <!-- imagen de respaldo: se muestra cuando un proyecto no tiene imagen -->
+  <rect width="960" height="600" fill="#EFF1F3"/>
+  <g transform="translate(84 -96.5)">
+    <rect x="221" y="239" width="350" height="315" rx="16" fill="#687787"/>
+    <path fill="#EFF1F3" d="M257 273H537V449L442 354Q430 342 418 354L257 515Z"/>
+    <circle cx="326" cy="344" r="35" fill="#687787"/>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "akamai",
+    "titulo": "Acreditación Akamai",
+    "emisor": "Akamai Technologies · Coursera",
+    "etiqueta": "Acreditación del curso",
+    "tipo": "Tecnología",
+    "fecha": "",
+    "destacada": true,
+    "descripcion": "Acreditación realizada durante el curso, emitida por Akamai Technologies a través de Coursera. Se puede comprobar en línea con su enlace oficial de verificación.",
+    "plataforma": "Coursera",
+    "verificacion": "https://www.coursera.org/account/accomplishments/verify/9JC9ARMS0XXD",
+    "pdf": "",
+    "icono": "fa-solid fa-award"
+  },
+  {
+    "id": "mos-expert",
+    "titulo": "Microsoft Office Specialist Expert",
+    "emisor": "Microsoft",
+    "tipo": "Tecnología",
+    "fecha": "",
+    "destacada": false,
+    "descripcion": "Certificación de Microsoft Office en nivel experto.",
+    "plataforma": "",
+    "verificacion": "",
+    "pdf": "",
+    "icono": ""
+  },
+  {
+    "id": "cambridge-fce",
+    "titulo": "Cambridge First Certificate in English (FCE)",
+    "emisor": "Cambridge English",
+    "tipo": "Idiomas",
+    "fecha": "",
+    "destacada": false,
+    "descripcion": "Examen de inglés de Cambridge de nivel B2.",
+    "plataforma": "",
+    "verificacion": "",
+    "pdf": "",
+    "icono": ""
+  },
+  {
+    "id": "delf-a2",
+    "titulo": "DELF A2",
+    "emisor": "France Éducation international",
+    "tipo": "Idiomas",
+    "fecha": "",
+    "destacada": false,
+    "descripcion": "Diploma oficial de francés, nivel A2.",
+    "plataforma": "",
+    "verificacion": "",
+    "pdf": "",
+    "icono": ""
+  },
+  {
+    "id": "tecnico-comunicacion",
+    "titulo": "Técnico en Comunicación",
+    "emisor": "",
+    "tipo": "Otras",
+    "fecha": "",
+    "destacada": false,
+    "descripcion": "",
+    "plataforma": "",
+    "verificacion": "",
+    "pdf": "",
+    "icono": ""
+  }
+]

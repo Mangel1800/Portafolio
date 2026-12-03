@@ -1,0 +1,221 @@
+[
+  {
+    "id": "recetario-inteligente",
+    "titulo": "Recetario inteligente",
+    "subtitulo": "Sistema recomendador de recetas mexicanas con gestión de caducidad",
+    "tipo": "Proyecto final · Matemáticas discretas",
+    "institucion": "Ibero",
+    "anio": "2026",
+    "areas": ["IA y datos", "Grafos y algoritmos", "Desarrollo web"],
+    "destacado": true,
+    "imagen": "assets/img/proyectos/recetario.jpg",
+    "imagen_alt": "Pantalla del Recetario inteligente con alertas de caducidad y recetas recomendadas",
+    "resumen": "Recomienda recetas mexicanas según lo que hay en el refrigerador y prioriza los ingredientes que están por caducar. Modela ingredientes y recetas como un grafo y arma menús de varios días con Dijkstra.",
+    "descripcion": [
+      "Proyecto final en equipo para reducir el desperdicio de comida en casa: a partir del inventario del refrigerador, el sistema indica qué recetas se pueden preparar y cuáles aprovechan primero los productos más próximos a caducar.",
+      "El análisis se hizo en Python (Jupyter) con recetas mexicanas de RecetasDeLaAbuela (SomosNLP) y la vida útil de los alimentos de FoodKeeper (USDA). Los resultados se exportan a JSON y una aplicación web estática los usa directamente en el navegador."
+    ],
+    "puntos": [
+      "Grafo bipartito de 51 ingredientes y 528 recetas (2,569 aristas).",
+      "Factibilidad de cada receta con lógica proposicional y prioridad por caducidad con una función de urgencia.",
+      "Menús de varios días con Dijkstra y agrupación de recetas parecidas con Kruskal.",
+      "Árbol de decisión (scikit-learn) que clasifica el tipo de platillo; el mismo modelo corre en el navegador.",
+      "Aplicación web con inventario guardado en el navegador, filtros, modo recetario y menú de varios días."
+    ],
+    "tecnologias": ["Python", "pandas", "scikit-learn", "NetworkX", "Jupyter", "JavaScript", "Bootstrap", "jQuery"],
+    "equipo": ["Bernardo Ruelas Cuevas", "Ángel Núñez Zamudio", "Nayib Alexis Toriz Alva"],
+    "enlaces": {
+      "demo": "https://recetario-ibero.netlify.app/",
+      "codigo": "https://github.com/Mangel1800/Proyecto-Logica",
+      "drive": "",
+      "documentacion": ""
+    }
+  },
+  {
+    "id": "cabina-fotografica",
+    "titulo": "Cabina fotográfica con filtros en tiempo real",
+    "subtitulo": "Sistema de procesamiento de imágenes en tiempo real",
+    "tipo": "Proyecto en equipo",
+    "institucion": "",
+    "anio": "",
+    "areas": ["Visión por computadora"],
+    "destacado": false,
+    "imagen": "assets/img/proyectos/procesamiento.jpg",
+    "imagen_alt": "Una misma imagen con los filtros del proyecto: original, sepia, gaussiano, bordes Sobel, Laplaciano y segmentación por color",
+    "resumen": "Aplicación de escritorio que toma el video de la cámara y aplica filtros en tiempo real: sepia, desenfoque gaussiano, bordes Sobel y Laplaciano, segmentación por color y detección de rostros.",
+    "descripcion": [
+      "Proyecto en equipo con Santiago Martin Sanchez Bolivar. Una interfaz en Tkinter controla la cámara: con botones se elige el filtro y con deslizadores se ajustan el brillo, la saturación y el tono en el espacio de color HSV.",
+      "La imagen procesada se puede capturar y guardar. El proyecto se planteó como un servicio de cabina fotográfica para eventos."
+    ],
+    "puntos": [
+      "Ajuste de brillo, saturación y tono (HSV) con deslizadores.",
+      "Filtros sepia (matriz de transformación), gaussiano, Sobel y Laplaciano.",
+      "Segmentación por color con máscara HSV y operaciones morfológicas.",
+      "Detección de rostros con clasificadores Haar de OpenCV.",
+      "Captura y guardado de la imagen procesada."
+    ],
+    "tecnologias": ["Python", "OpenCV", "NumPy", "Tkinter"],
+    "equipo": ["Ángel Núñez Zamudio", "Santiago Martin Sanchez Bolivar"],
+    "enlaces": {
+      "demo": "",
+      "codigo": "https://github.com/Mangel1800/Proyecto-ProcesamientoImg",
+      "drive": "",
+      "documentacion": ""
+    }
+  },
+  {
+    "id": "grafo-metro-cdmx",
+    "titulo": "Grafo del Metro de la CDMX",
+    "subtitulo": "Modelo de la red del Metro como grafo y búsqueda de la ruta más corta",
+    "tipo": "Actividad · Matemáticas discretas",
+    "institucion": "Ibero",
+    "anio": "2026",
+    "areas": ["Grafos y algoritmos"],
+    "destacado": false,
+    "imagen": "assets/img/proyectos/metro-cdmx.jpg",
+    "imagen_alt": "Grafo de la red del Metro de la Ciudad de México con cada línea en su color",
+    "resumen": "La red del Metro de la Ciudad de México como grafo: cada estación es un nodo y cada tramo una arista. Identifica las estaciones de transbordo y encuentra la ruta más corta con Dijkstra.",
+    "descripcion": [
+      "Dos actividades de clase sobre el mismo grafo. En la primera se construye la red con NetworkX a partir de las 12 líneas, se identifican las estaciones de transbordo y se dibuja el mapa con el color de cada línea.",
+      "En la segunda se agrega a cada tramo una distancia aproximada en kilómetros (longitud de la línea entre su número de tramos) y se implementa Dijkstra con cola de prioridad, mostrando paso a paso cómo avanza la búsqueda."
+    ],
+    "puntos": [
+      "163 estaciones, 183 conexiones y 28 estaciones de transbordo.",
+      "Rutas con indicaciones de en qué línea subir y dónde transbordar.",
+      "Dijkstra implementado con cola de prioridad (heapq) y modo paso a paso.",
+      "Ejemplo: de Coyoacán a Eje Central en 3.602 km."
+    ],
+    "tecnologias": ["Python", "NetworkX", "Matplotlib", "Jupyter"],
+    "equipo": [],
+    "enlaces": {
+      "demo": "",
+      "codigo": "https://github.com/Mangel1800/Logica/tree/main/Tareas%20y%20Acts/Grafo%20Metro",
+      "drive": "",
+      "documentacion": ""
+    }
+  },
+  {
+    "id": "deteccion-phishing",
+    "titulo": "Detección de phishing con un modelo entrenado",
+    "subtitulo": "Clasificación de correos con Random Forest",
+    "tipo": "Proyecto",
+    "institucion": "",
+    "anio": "",
+    "areas": ["IA y datos", "Ciberseguridad"],
+    "destacado": false,
+    "imagen": "assets/img/proyectos/phishing.jpg",
+    "imagen_alt": "Notebook con resultados del modelo de detección de phishing",
+    "resumen": "Modelo de Random Forest entrenado para identificar correos de phishing, con limpieza de texto, embeddings de spaCy y validación cruzada.",
+    "descripcion": [
+      "Proyecto de machine learning para distinguir correos de phishing. Se entrenó un modelo de Random Forest con los datasets Assassin.csv y CEAS-08.csv.",
+      "El proceso incluye la limpieza del texto, la representación de cada correo con embeddings de spaCy y la evaluación del modelo con validación cruzada."
+    ],
+    "puntos": [
+      "Limpieza y preparación del texto de los correos.",
+      "Embeddings con spaCy.",
+      "Random Forest evaluado con validación cruzada."
+    ],
+    "tecnologias": ["Python", "spaCy", "Random Forest", "Validación cruzada"],
+    "equipo": [],
+    "enlaces": {
+      "demo": "",
+      "codigo": "",
+      "drive": "https://drive.google.com/drive/folders/1My_9GkvJq2QSALC4EnEfBYYdu7fPyjPl?usp=sharing",
+      "documentacion": ""
+    }
+  },
+  {
+    "id": "pagina-restaurante",
+    "titulo": "Página web de restaurante",
+    "subtitulo": "Sitio de ejemplo para Trattoria di Napoli, un restaurante italiano ficticio",
+    "tipo": "Proyecto · Desarrollo web",
+    "institucion": "",
+    "anio": "2025",
+    "areas": ["Desarrollo web"],
+    "destacado": false,
+    "imagen": "assets/img/proyectos/restaurante.jpg",
+    "imagen_alt": "Página de inicio de Trattoria di Napoli: foto del interior del restaurante con el título Bienvenidos a Trattoria di Napoli",
+    "resumen": "Sitio web de ejemplo para Trattoria di Napoli, un restaurante italiano ficticio: página de inicio, menú con platillos y precios, galería de fotos y página de contacto con formulario.",
+    "descripcion": [
+      "Página web con fines educativos para Trattoria di Napoli, un restaurante ficticio de cocina italiana en la Ciudad de México.",
+      "El sitio tiene cuatro páginas enlazadas desde la barra de navegación (Inicio, Menú, Galería y Contacto) y un pie de página con enlaces a redes sociales. Un aviso aclara que es un ejemplo y no un restaurante real."
+    ],
+    "puntos": [
+      "Menú con seis platillos italianos, cada uno con su foto y su precio en pesos.",
+      "Galería con fotos de los platillos.",
+      "Página de contacto con un formulario de nombre, correo y mensaje.",
+      "Navegación entre las cuatro páginas del sitio."
+    ],
+    "tecnologias": ["HTML", "CSS", "Bootstrap"],
+    "equipo": [],
+    "enlaces": {
+      "demo": "https://angelnz-restaurante-ej.netlify.app/",
+      "codigo": "https://github.com/Mangel1800/Web-EJ_Restaurante",
+      "drive": "",
+      "documentacion": ""
+    }
+  },
+  {
+    "id": "bot-discord",
+    "titulo": "Bot de Discord",
+    "subtitulo": "Automatización de tareas en servidores de Discord",
+    "tipo": "Proyecto",
+    "institucion": "",
+    "anio": "",
+    "areas": ["Desarrollo de software"],
+    "destacado": true,
+    "imagen": "assets/img/proyectos/discord-bot.jpg",
+    "imagen_alt": "Conversación de Discord en la que el bot responde a los comandos ping, add y embed",
+    "resumen": "Bot de Discord en JavaScript que automatiza tareas y mejora la interacción en servidores: comandos personalizados, sistema de niveles y administración básica, con datos en MongoDB.",
+    "descripcion": [
+      "Bot desarrollado con JavaScript (Node.js y discord.js) para automatizar tareas y mejorar la interacción en servidores de Discord.",
+      "Guarda la información en MongoDB por medio de Mongoose y usa archivos JSON para su configuración."
+    ],
+    "puntos": [
+      "Comandos personalizados.",
+      "Sistema de niveles.",
+      "Herramientas de administración básica.",
+      "Comandos de barra probados en un servidor: /ping, /add (suma), /embed (mensaje con formato) y /hey."
+    ],
+    "tecnologias": ["JavaScript", "Node.js", "discord.js", "MongoDB", "Mongoose", "JSON"],
+    "equipo": [],
+    "enlaces": {
+      "demo": "",
+      "codigo": "https://github.com/Mangel1800/Bot-Discord",
+      "drive": "",
+      "documentacion": ""
+    }
+  },
+  {
+    "id": "visitas-museos",
+    "titulo": "Visitas a museos",
+    "subtitulo": "Aplicación web para consultar y filtrar registros de visitas a museos",
+    "tipo": "Proyecto · Desarrollo web",
+    "institucion": "",
+    "anio": "",
+    "areas": ["Desarrollo web", "Bases de datos"],
+    "destacado": false,
+    "imagen": "assets/img/proyectos/museos.jpg",
+    "imagen_alt": "Pantalla de Visitas a Museos con los filtros, la cinta de resumen y la tabla de visitas",
+    "resumen": "Página web que consulta una base de datos MySQL con visitas a museos: filtra por fechas, motivo, lengua, nacionalidad, residencia, frecuencia y estudios, y resume los resultados.",
+    "descripcion": [
+      "Aplicación web que muestra los datos de los visitantes de museos guardados en MySQL: edad, nacionalidad, país de residencia, estudios, lenguas, motivo de la visita, transporte y acompañantes.",
+      "La página envía los filtros en formato JSON a un archivo PHP, que arma las consultas a la base de datos y regresa el resumen y las tablas."
+    ],
+    "puntos": [
+      "Filtros por rango de fechas, motivo, lengua, nacionalidad, país de residencia, frecuencia de visita y estudios; lenguas y nacionalidades aceptan varias opciones a la vez.",
+      "Lista de los filtros activos, cada uno con su botón para quitarlo.",
+      "Resumen con visitas totales, nacionales y extranjeras, la lengua más hablada y el motivo más común.",
+      "Pestañas con la tabla de visitas y una tabla por país con residentes, visitantes y lenguas principales.",
+      "Consultas con sentencias preparadas (mysqli) para evitar inyección SQL."
+    ],
+    "tecnologias": ["HTML", "CSS", "JavaScript", "jQuery", "PHP", "MySQL"],
+    "equipo": [],
+    "enlaces": {
+      "demo": "",
+      "codigo": "https://github.com/Mangel1800/Proyecto-Museos",
+      "drive": "",
+      "documentacion": ""
+    }
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "formacion": [
+    {
+      "titulo": "Ingeniería en Inteligencia Artificial",
+      "organizacion": "Universidad Iberoamericana Ciudad de México",
+      "categoria": "Licenciatura",
+      "periodo": "En curso",
+      "descripcion": "Licenciatura en curso en la Ibero Ciudad de México.",
+      "puntos": [
+        "Proyecto final de Matemáticas discretas: Recetario inteligente, con grafos, Dijkstra, Kruskal y un árbol de decisión.",
+        "Actividades de grafos en Python, como el modelo de la red del Metro de la CDMX."
+      ],
+      "etiquetas": ["Inteligencia artificial", "Matemáticas discretas", "Python"],
+      "detalles": [],
+      "enfoque": {"area": "IA / Datos", "puntos": ["Inteligencia artificial", "Grafos y algoritmos", "Machine learning"]}
+    },
+    {
+      "titulo": "Cybersecurity Boot Camp",
+      "organizacion": "University of Ottawa",
+      "categoria": "Boot camp",
+      "periodo": "15 al 26 de junio de 2025",
+      "descripcion": "Formación en seguridad de redes orientada a Fortinet FCP y clases de inteligencia artificial aplicada a la ciberseguridad.",
+      "puntos": [],
+      "etiquetas": ["Seguridad de redes", "Fortinet", "IA aplicada a la ciberseguridad"],
+      "detalles": [],
+      "enfoque": {"area": "Ciberseguridad", "puntos": ["Seguridad de redes", "Fortinet FCP", "IA + seguridad"]}
+    },
+    {
+      "titulo": "Formación musical en violín y piano",
+      "organizacion": "Escuela Municipal de Bellas Artes (EMBA) de Veracruz",
+      "categoria": "Música",
+      "periodo": "2015 – 2020",
+      "descripcion": "Nivel básico de música en violín y piano. Tuve la oportunidad de presentarme con la orquesta de la EMBA Veracruz en diferentes eventos.",
+      "puntos": [],
+      "etiquetas": ["Violín", "Piano", "Orquesta"],
+      "detalles": [],
+      "enfoque": null
+    }
+  ],
+  "actividades": [
+    {
+      "titulo": "Investigación de vulnerabilidad",
+      "organizacion": "Algebraix",
+      "categoria": "Investigación de seguridad",
+      "periodo": "mar 2023 – ago 2023",
+      "descripcion": "",
+      "puntos": [
+        "Detecté y documenté una vulnerabilidad XSS reflejada en la página principal.",
+        "Colaboré con el equipo en la corrección y validé el parche, para cerrar el incidente sin regresiones."
+      ],
+      "etiquetas": ["XSS reflejado", "Seguridad web", "Validación de parches"],
+      "detalles": [],
+      "enfoque": {"area": "Seguridad web", "puntos": ["Detección de XSS", "Documentación", "Validación del parche"]}
+    }
+  ]
+}

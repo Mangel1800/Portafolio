@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <title>Experiencia | Ángel Núñez Zamudio</title>
+    <meta name="description" content="Formación académica, experiencia y actividades de Ángel Núñez Zamudio: Ingeniería en IA en la Ibero, Cybersecurity Boot Camp de la University of Ottawa e investigación de seguridad.">
+    <meta name="author" content="Ángel Núñez Zamudio">
+    <meta name="theme-color" content="#120A21">
+    <script src="assets/js/tema.js"></script>
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Montserrat:wght@400..800&display=swap">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body data-pagina="experiencia">
+
+    <a href="#contenido" class="salto-contenido">Saltar al contenido</a>
+    <header id="encabezado"></header>
+    <noscript><p class="aviso-noscript">Este sitio usa JavaScript para el menú y para mostrar proyectos, experiencia y acreditaciones.</p></noscript>
+
+    <main id="contenido">
+      <section class="seccion seccion-pagina" aria-labelledby="titulo_pagina">
+        <div class="contenedor">
+          <div class="seccion-encabezado">
+            <div class="seccion-cabeza" data-animar>
+              <span class="seccion-etiqueta"><span class="etiqueta-linea" aria-hidden="true"></span>Trayectoria / 2015 — hoy</span>
+              <h1 class="seccion-titulo" id="titulo_pagina">Experiencia<span>.</span></h1>
+            </div>
+            <p class="seccion-descripcion" data-animar="fade">Mi formación académica y mi experiencia práctica.</p>
+          </div>
+
+          <hr class="divisor" data-animar="linea">
+
+          <nav class="subnav" aria-label="Secciones de la página" data-animar="fade">
+            <a href="#formacion"><span>01</span> Formación académica</a>
+            <a href="#actividades"><span>02</span> Experiencia y actividades</a>
+          </nav>
+
+          <!-- Formacion academica (data/experiencia.json -> "formacion") -->
+          <div class="bloque" id="formacion">
+            <h2 class="subtitulo" data-animar><span class="numero">01</span> Formación académica</h2>
+            <div class="lista-exp" id="lista_formacion" aria-busy="true" data-animar-grupo>
+              <div class="cargando"><span class="spinner-border" aria-hidden="true"></span> Cargando formación...</div>
+            </div>
+          </div>
+
+          <!-- Experiencia y actividades (data/experiencia.json -> "actividades") -->
+          <div class="bloque" id="actividades">
+            <h2 class="subtitulo" data-animar><span class="numero">02</span> Experiencia y actividades</h2>
+            <div class="lista-exp" id="lista_actividades" aria-busy="true" data-animar-grupo>
+              <div class="cargando"><span class="spinner-border" aria-hidden="true"></span> Cargando experiencia...</div>
+            </div>
+          </div>
+
+          <div class="cinta-cv" data-animar>
+            <p>¿Quieres toda mi trayectoria en un solo documento?</p>
+            <div class="botones">
+              <a href="assets/files/CV_Angel_Nunez_Zamudio.pdf" class="btn-type2" download>
+                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Descargar CV
+              </a>
+              <a href="projects.html" class="btn-type1">Ver proyectos <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="pie"></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/experiencia.js"></script>
+  </body>
+</html>

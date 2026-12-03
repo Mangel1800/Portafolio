@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <title>Proyectos | Ángel Núñez Zamudio</title>
+    <meta name="description" content="Proyectos académicos y personales de Ángel Núñez Zamudio: inteligencia artificial, grafos, visión por computadora, ciberseguridad y desarrollo de software.">
+    <meta name="author" content="Ángel Núñez Zamudio">
+    <meta name="theme-color" content="#120A21">
+    <script src="assets/js/tema.js"></script>
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Montserrat:wght@400..800&display=swap">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body data-pagina="proyectos">
+
+    <a href="#contenido" class="salto-contenido">Saltar al contenido</a>
+    <header id="encabezado"></header>
+    <noscript><p class="aviso-noscript">Este sitio usa JavaScript para el menú y para mostrar proyectos, experiencia y acreditaciones.</p></noscript>
+
+    <main id="contenido">
+      <section class="seccion seccion-pagina" aria-labelledby="titulo_pagina">
+        <div class="contenedor">
+          <div class="seccion-encabezado">
+            <div class="seccion-cabeza" data-animar>
+              <span class="seccion-etiqueta"><span class="etiqueta-linea" aria-hidden="true"></span>Proyectos / Académicos y personales</span>
+              <h1 class="seccion-titulo" id="titulo_pagina">Proyectos<span>.</span></h1>
+            </div>
+            <p class="seccion-descripcion" data-animar="fade">Lo que he construido en la universidad y por mi cuenta. Abre cada proyecto para ver qué hace, con qué lo hice y sus enlaces.</p>
+          </div>
+
+          <hr class="divisor" data-animar="linea">
+
+          <h2 class="visually-hidden">Lista de proyectos</h2>
+
+          <!-- Filtros por area (los dibuja proyectos.js) -->
+          <div class="barra-filtros" data-animar="fade">
+            <div class="filtros" id="filtros_proyectos" role="group" aria-label="Filtrar proyectos por área"></div>
+            <p class="conteo" id="conteo_proyectos" aria-live="polite"></p>
+          </div>
+
+          <!-- Tarjetas (data/proyectos.json) -->
+          <div class="grid-proyectos" id="grid_proyectos" aria-busy="true" data-animar-grupo>
+            <div class="cargando"><span class="spinner-border" aria-hidden="true"></span> Cargando proyectos...</div>
+          </div>
+
+          <div class="pie-lista" data-animar="fade">
+            <span>MÁS CÓDIGO EN MI PERFIL</span>
+            <a href="https://github.com/Mangel1800" target="_blank" rel="noopener noreferrer">
+              EXPLORAR GITHUB <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Detalle de cada proyecto (lo llena proyectos.js) -->
+    <div class="modal fade" id="modal_proyecto" tabindex="-1" aria-labelledby="modal_proyecto_titulo">
+      <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <span class="modal-meta" id="modal_proyecto_meta"></span>
+              <h2 class="modal-title" id="modal_proyecto_titulo">Proyecto</h2>
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body" id="modal_proyecto_cuerpo"></div>
+        </div>
+      </div>
+    </div>
+
+    <footer id="pie"></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/proyectos.js"></script>
+  </body>
+</html>
