@@ -31,6 +31,38 @@
       "documentacion": ""
     }
   },
+    {
+    "id": "citas-hospital",
+    "titulo": "Sistema de citas médicas",
+    "subtitulo": "Gestión de citas para un hospital público en C",
+    "tipo": "Proyecto final · Fundamentos de Programación y Laboratorio",
+    "institucion": "Ibero",
+    "anio": "2026",
+    "areas": ["Desarrollo de software"],
+    "destacado": false,
+    "imagen": "assets/img/proyectos/hospital-citas.jpg",
+    "imagen_alt": "Programa de citas médicas en la terminal de Emacs",
+    "resumen": "Programa de consola en C que registra citas en cuatro especialidades, ordena la fila de espera dando prioridad a adultos mayores, embarazadas y personas con discapacidad, y genera un reporte del día.",
+    "descripcion": [
+      "Programa de consola en C para administrar las citas del día de un hospital público con cuatro especialidades: Medicina general, Pediatría, Ginecología y Odontología.",
+      "Los pacientes con prioridad (60 años o más, embarazadas o personas con discapacidad) pasan antes, y dentro de cada grupo se respeta el orden de llegada."
+    ],
+    "puntos": [
+      "Registro de citas con validación de cada dato: nombre, edad de 0 a 120 y reglas por especialidad",
+      "Lista de espera por especialidad y opción para atender al siguiente paciente.",
+      "Consulta de cualquier cita por folio, dice cuántos pacientes faltan antes que ella.",
+      "Cancelación de cita con confirmación.",
+      "Reporte del día con citas atendidas, en espera y canceladas, porcentaje de pacientes con prioridad y una gráfica de barras en terminal."
+    ],
+    "tecnologias": ["C"],
+    "equipo": [],
+    "enlaces": {
+      "demo": "",
+      "codigo": "https://github.com/Mangel1800/Fundamentos_C/tree/main/proyecto",
+      "drive": "",
+      "documentacion": ""
+    }
+  },
   {
     "id": "cabina-fotografica",
     "titulo": "Cabina fotográfica con filtros en tiempo real",
