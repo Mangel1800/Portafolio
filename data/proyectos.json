@@ -64,38 +64,6 @@
     }
   },
   {
-    "id": "cabina-fotografica",
-    "titulo": "Cabina fotográfica con filtros en tiempo real",
-    "subtitulo": "Sistema de procesamiento de imágenes en tiempo real",
-    "tipo": "Proyecto en equipo",
-    "institucion": "",
-    "anio": "",
-    "areas": ["Visión por computadora"],
-    "destacado": false,
-    "imagen": "assets/img/proyectos/procesamiento.jpg",
-    "imagen_alt": "Una misma imagen con los filtros del proyecto: original, sepia, gaussiano, bordes Sobel, Laplaciano y segmentación por color",
-    "resumen": "Aplicación de escritorio que toma el video de la cámara y aplica filtros en tiempo real: sepia, desenfoque gaussiano, bordes Sobel y Laplaciano, segmentación por color y detección de rostros.",
-    "descripcion": [
-      "Proyecto en equipo con Santiago Martin Sanchez Bolivar. Una interfaz en Tkinter controla la cámara: con botones se elige el filtro y con deslizadores se ajustan el brillo, la saturación y el tono en el espacio de color HSV.",
-      "La imagen procesada se puede capturar y guardar. El proyecto se planteó como un servicio de cabina fotográfica para eventos."
-    ],
-    "puntos": [
-      "Ajuste de brillo, saturación y tono (HSV) con deslizadores.",
-      "Filtros sepia (matriz de transformación), gaussiano, Sobel y Laplaciano.",
-      "Segmentación por color con máscara HSV y operaciones morfológicas.",
-      "Detección de rostros con clasificadores Haar de OpenCV.",
-      "Captura y guardado de la imagen procesada."
-    ],
-    "tecnologias": ["Python", "OpenCV", "NumPy", "Tkinter"],
-    "equipo": ["Ángel Núñez Zamudio", "Santiago Martin Sanchez Bolivar"],
-    "enlaces": {
-      "demo": "",
-      "codigo": "https://github.com/AngelNZ18/Proyecto-ProcesamientoImg",
-      "drive": "",
-      "documentacion": ""
-    }
-  },
-  {
     "id": "grafo-metro-cdmx",
     "titulo": "Grafo del Metro de la CDMX",
     "subtitulo": "Modelo de la red del Metro como grafo y búsqueda de la ruta más corta",
@@ -122,6 +90,38 @@
     "enlaces": {
       "demo": "",
       "codigo": "https://github.com/Mangel1800/Logica/tree/main/Tareas%20y%20Acts/Grafo%20Metro",
+      "drive": "",
+      "documentacion": ""
+    }
+  },
+  {
+    "id": "cabina-fotografica",
+    "titulo": "Cabina fotográfica con filtros en tiempo real",
+    "subtitulo": "Sistema de procesamiento de imágenes en tiempo real",
+    "tipo": "Proyecto en equipo",
+    "institucion": "",
+    "anio": "2025",
+    "areas": ["Visión por computadora"],
+    "destacado": false,
+    "imagen": "assets/img/proyectos/procesamiento.jpg",
+    "imagen_alt": "Una misma imagen con los filtros del proyecto: original, sepia, gaussiano, bordes Sobel, Laplaciano y segmentación por color",
+    "resumen": "Aplicación de escritorio que toma el video de la cámara y aplica filtros en tiempo real: sepia, desenfoque gaussiano, bordes Sobel y Laplaciano, segmentación por color y detección de rostros.",
+    "descripcion": [
+      "Proyecto en equipo con Santiago Martin Sanchez Bolivar. Una interfaz en Tkinter controla la cámara: con botones se elige el filtro y con deslizadores se ajustan el brillo, la saturación y el tono en el espacio de color HSV.",
+      "La imagen procesada se puede capturar y guardar. El proyecto se planteó como un servicio de cabina fotográfica para eventos."
+    ],
+    "puntos": [
+      "Ajuste de brillo, saturación y tono (HSV) con deslizadores.",
+      "Filtros sepia (matriz de transformación), gaussiano, Sobel y Laplaciano.",
+      "Segmentación por color con máscara HSV y operaciones morfológicas.",
+      "Detección de rostros con clasificadores Haar de OpenCV.",
+      "Captura y guardado de la imagen procesada."
+    ],
+    "tecnologias": ["Python", "OpenCV", "NumPy", "Tkinter"],
+    "equipo": ["Ángel Núñez Zamudio", "Santiago Martin Sanchez Bolivar"],
+    "enlaces": {
+      "demo": "",
+      "codigo": "https://github.com/AngelNZ18/Proyecto-ProcesamientoImg",
       "drive": "",
       "documentacion": ""
     }
@@ -162,7 +162,7 @@
     "subtitulo": "Sitio de ejemplo para Trattoria di Napoli, un restaurante italiano ficticio",
     "tipo": "Proyecto · Desarrollo web",
     "institucion": "",
-    "anio": "2025",
+    "anio": "2023",
     "areas": ["Desarrollo web"],
     "destacado": false,
     "imagen": "assets/img/proyectos/restaurante.jpg",
@@ -193,7 +193,7 @@
     "subtitulo": "Automatización de tareas en servidores de Discord",
     "tipo": "Proyecto",
     "institucion": "",
-    "anio": "",
+    "anio": "2024",
     "areas": ["Desarrollo de software"],
     "destacado": true,
     "imagen": "assets/img/proyectos/discord-bot.jpg",
@@ -224,7 +224,7 @@
     "subtitulo": "Aplicación web para consultar y filtrar registros de visitas a museos",
     "tipo": "Proyecto · Desarrollo web",
     "institucion": "",
-    "anio": "",
+    "anio": "2025",
     "areas": ["Desarrollo web", "Bases de datos"],
     "destacado": false,
     "imagen": "assets/img/proyectos/museos.jpg",
